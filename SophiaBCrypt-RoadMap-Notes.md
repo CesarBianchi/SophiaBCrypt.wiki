@@ -1,5 +1,12 @@
 Welcome to the SophiaBCrypt wiki!
 
+##  November 21, 2018
+###  More Simple, more beautiful
+Now, you should be surprised: We have made a new interface, simpler, lighter, and why not, more beautiful!
+What else are we thinking of for the next releases? May be a installation tool ? Wait for this ;)
+
+***
+
 ##  November 13, 2018
 ###  We have finished MultiLanguage Tool !
 We are pleased to announce that Sophia BCrypt is now multilingual!
