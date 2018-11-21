@@ -1,7 +1,7 @@
 Welcome to the SophiaBCrypt wiki!
 
 ##  November 21, 2018
-###  More Simple, more beautiful
+###  More Simple, More Beautiful, More SophiaBCrypt
 Now, you should be surprised: We have made a new interface, simpler, lighter, and why not, more beautiful!
 What else are we thinking of for the next releases? May be a installation tool ? Wait for this ;)
 
